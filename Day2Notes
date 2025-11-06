@@ -41,3 +41,22 @@ Scala
     println(p1) // Person(Unknown,0)
     println(p2) // Person(Alice,0)
     println(p3) // Person(Bob,30)
+
+    -----------------------------------------------------------------
+
+    Class and objects
+    Normal class vs Case Class
+    apply and unapply methods
+    Companion Object
+    Auxillary Constructors
+    Operator Overloading
+    Methods with default paramaters
+    Method Overloading
+
+
+    -------------------------------
+  import spark.implicit._
+    val x:String = 34004
+    val y:Student = (1,"Raj","MCA")
+     //implicit conversion tuple to Student
+     val z:Amount=930490.34

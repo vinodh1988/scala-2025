@@ -4588,3 +4588,15 @@ WARNING: Unmatched cancel notification for request id 5163
 2025.11.06 13:06:40 WARN  no build target for: /Users/vinodh/Downloads/Ebooks/PythonWorks/operatoroverloading3.scala
 2025.11.06 13:06:40 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/operatoroverloading3.scala. Using presentation compiler with project's scala-library version: 3.3.6
 2025.11.06 13:06:40 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/operatoroverloading3.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:07:47 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicitclass.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:07:47 WARN  no build target for: /Users/vinodh/Downloads/Ebooks/PythonWorks/implicitclass.scala
+2025.11.06 13:07:47 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicitclass.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:07:47 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicitclass.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:07:50 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:07:50 WARN  no build target for: /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala
+2025.11.06 13:07:50 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:16:15 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:16:15 WARN  no build target for: /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala
+2025.11.06 13:16:15 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:16:16 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 13:17:30 INFO  no build target found for /Users/vinodh/Downloads/Ebooks/PythonWorks/implicit.scala. Using presentation compiler with project's scala-library version: 3.3.6
