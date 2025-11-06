@@ -10,3 +10,16 @@ Programming
     salary ---> Employee
 
               Stateful - mutable -- business 
+
+
+---------------------------------------
+
+Class? --- ( Instance member vs class members)
+
+
+class Student
+
+object Student {
+
+
+}

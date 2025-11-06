@@ -1,0 +1,43 @@
+Scala
+----
+    Priority - Immutability
+    Functional Programming language
+    Also Supports Object oriented Programming
+    No Multiple inheritance
+    No Interface(instead we have trait)
+    No Concept of static keyword
+    Instead we have concept called Companion Object
+    Class are of two types in scala - Normal class and Case class
+
+
+    | Feature                | Normal Class                | Case Class                        |
+    |------------------------|----------------------------|-----------------------------------|
+    | Syntax                 | `class MyClass {}`         | `case class MyClass()`            |
+    | Immutability           | Mutable by default         | Immutable by default              |
+    | Equality               | Reference equality         | Structural equality               |
+    | Pattern Matching       | Not supported              | Supported                         |
+    | Copy Method            | Not available              | Available (`copy()`)              |
+    | Serialization          | Not serializable by default| Serializable by default           |
+    | Companion Object       | Not auto-generated         | Auto-generated                    |
+    | Useful for             | General purpose classes    | Modeling immutable data           |
+
+    val sample = new Sample("John", 25)
+    val sample2 = new Sample("John",25)
+    print(sample == sample2) // false for normal class, true for case class
+
+    def greet(name: String = "Guest"): Unit = {
+        println(s"Hello, $name!")
+    }
+
+    greet()           // Output: Hello, Guest!
+    greet("Vinodh")   // Output: Hello, Vinodh!
+
+    case class Person(name: String = "Unknown", age: Int = 0)
+
+    val p1 = Person()
+    val p2 = Person("Alice")
+    val p3 = Person("Bob", 30)
+
+    println(p1) // Person(Unknown,0)
+    println(p2) // Person(Alice,0)
+    println(p3) // Person(Bob,30)
