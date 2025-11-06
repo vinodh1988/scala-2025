@@ -1,0 +1,1001 @@
+message,category
+Connection timed out.,error
+Process finished.,info
+Invalid input.,error
+Password changed.,success
+Permission denied.,error
+Operation completed successfully.,success
+Low disk space.,warning
+Process started.,warning
+Process finished.,warning
+Permission denied.,error
+Session expired.,info
+File not found.,debug
+Resource unavailable.,error
+Data saved.,success
+Low disk space.,error
+User logged in.,warning
+Connection timed out.,info
+Permission denied.,debug
+Data saved.,info
+Process finished.,error
+Process finished.,warning
+File not found.,warning
+Low disk space.,warning
+Password changed.,success
+Low disk space.,success
+User logged in.,info
+Low disk space.,info
+File not found.,error
+Process started.,warning
+Process started.,warning
+Permission denied.,error
+Resource unavailable.,info
+File not found.,info
+File not found.,error
+Configuration updated.,warning
+Operation completed successfully.,error
+Operation completed successfully.,debug
+Low disk space.,info
+Update available.,success
+Process started.,error
+Permission denied.,warning
+File not found.,warning
+Update available.,error
+Operation completed successfully.,debug
+Update available.,success
+Update available.,error
+Process finished.,success
+Process started.,error
+Low disk space.,warning
+Resource unavailable.,debug
+Configuration updated.,debug
+Data saved.,debug
+Invalid input.,debug
+Session expired.,warning
+Update available.,warning
+Update available.,success
+User logged in.,success
+Process finished.,debug
+User logged in.,success
+Low disk space.,success
+Low disk space.,warning
+Password changed.,info
+Permission denied.,error
+Operation completed successfully.,warning
+Invalid input.,error
+Process started.,warning
+Resource unavailable.,error
+Data saved.,error
+Low disk space.,debug
+Permission denied.,info
+Permission denied.,error
+Data saved.,error
+Process finished.,info
+Resource unavailable.,success
+Configuration updated.,debug
+Process started.,error
+Process finished.,error
+User logged in.,success
+Process started.,debug
+File not found.,warning
+Password changed.,error
+Configuration updated.,success
+File not found.,info
+Low disk space.,error
+Connection timed out.,error
+Session expired.,warning
+File not found.,debug
+File not found.,warning
+Low disk space.,info
+File not found.,error
+Operation completed successfully.,info
+Invalid input.,success
+Password changed.,error
+Configuration updated.,info
+Process started.,debug
+Connection timed out.,error
+Data saved.,info
+Password changed.,success
+File not found.,debug
+Operation completed successfully.,error
+Resource unavailable.,warning
+Low disk space.,debug
+Permission denied.,info
+Low disk space.,error
+Configuration updated.,warning
+Update available.,error
+Connection timed out.,error
+Resource unavailable.,warning
+User logged in.,info
+Data saved.,error
+Invalid input.,debug
+Permission denied.,error
+Session expired.,info
+File not found.,info
+Session expired.,info
+Resource unavailable.,error
+Configuration updated.,error
+Operation completed successfully.,debug
+Resource unavailable.,success
+User logged in.,info
+Permission denied.,debug
+Low disk space.,info
+Session expired.,success
+Connection timed out.,debug
+Resource unavailable.,debug
+Operation completed successfully.,info
+Low disk space.,warning
+Connection timed out.,debug
+Update available.,info
+Update available.,info
+Password changed.,success
+Connection timed out.,debug
+Session expired.,warning
+Operation completed successfully.,error
+Resource unavailable.,success
+Permission denied.,warning
+Invalid input.,debug
+Process finished.,info
+Process started.,error
+Low disk space.,info
+Process started.,error
+Low disk space.,info
+Data saved.,debug
+Session expired.,warning
+Invalid input.,success
+Invalid input.,error
+Process finished.,warning
+Configuration updated.,warning
+Session expired.,error
+Invalid input.,info
+Low disk space.,warning
+Permission denied.,error
+Process started.,error
+Process finished.,success
+Connection timed out.,error
+Update available.,success
+Connection timed out.,warning
+Data saved.,debug
+Process started.,debug
+Resource unavailable.,info
+User logged in.,success
+Data saved.,error
+Low disk space.,success
+Session expired.,error
+Process started.,success
+User logged in.,success
+Process started.,success
+Connection timed out.,debug
+Data saved.,warning
+Low disk space.,debug
+Invalid input.,success
+Update available.,info
+User logged in.,error
+Update available.,error
+Invalid input.,error
+User logged in.,success
+Process started.,debug
+Process started.,success
+Connection timed out.,info
+Process finished.,debug
+Resource unavailable.,success
+Data saved.,error
+Low disk space.,debug
+Invalid input.,info
+Process finished.,debug
+Data saved.,error
+Permission denied.,warning
+Data saved.,success
+Process finished.,debug
+Update available.,error
+User logged in.,info
+Permission denied.,warning
+File not found.,info
+Password changed.,info
+Process started.,success
+Password changed.,debug
+Process started.,debug
+Session expired.,success
+Configuration updated.,debug
+Data saved.,warning
+Update available.,error
+Resource unavailable.,error
+Resource unavailable.,debug
+Update available.,warning
+Update available.,warning
+Invalid input.,warning
+Process started.,error
+File not found.,debug
+Data saved.,error
+Password changed.,debug
+Permission denied.,warning
+Process started.,info
+Process finished.,debug
+Connection timed out.,debug
+Resource unavailable.,error
+Permission denied.,info
+Process finished.,success
+User logged in.,info
+Permission denied.,warning
+Operation completed successfully.,debug
+Low disk space.,warning
+Session expired.,error
+User logged in.,info
+Configuration updated.,success
+Session expired.,success
+Connection timed out.,success
+Invalid input.,success
+Invalid input.,success
+Invalid input.,debug
+Update available.,error
+Resource unavailable.,warning
+Permission denied.,success
+Update available.,warning
+Permission denied.,warning
+Session expired.,success
+Permission denied.,warning
+File not found.,debug
+Connection timed out.,info
+Session expired.,info
+Session expired.,warning
+Process started.,error
+Permission denied.,debug
+Resource unavailable.,debug
+Password changed.,info
+Update available.,info
+Operation completed successfully.,error
+Connection timed out.,info
+Configuration updated.,info
+Operation completed successfully.,info
+Invalid input.,error
+Data saved.,debug
+Invalid input.,success
+Low disk space.,warning
+Configuration updated.,error
+Process started.,debug
+Process started.,error
+Invalid input.,error
+User logged in.,debug
+Update available.,success
+Password changed.,info
+Permission denied.,info
+Invalid input.,success
+Session expired.,debug
+Process finished.,debug
+Invalid input.,success
+Operation completed successfully.,warning
+Low disk space.,debug
+Process started.,info
+Invalid input.,info
+Password changed.,success
+Process finished.,info
+Low disk space.,success
+File not found.,error
+Permission denied.,info
+Session expired.,success
+Connection timed out.,error
+Session expired.,error
+User logged in.,success
+User logged in.,debug
+Process finished.,success
+Low disk space.,debug
+Operation completed successfully.,error
+Process finished.,warning
+Process started.,debug
+Password changed.,debug
+File not found.,debug
+Operation completed successfully.,debug
+Configuration updated.,warning
+Process finished.,debug
+Session expired.,debug
+Password changed.,info
+Configuration updated.,info
+Password changed.,debug
+Configuration updated.,error
+Resource unavailable.,debug
+Resource unavailable.,error
+Update available.,info
+Permission denied.,debug
+Operation completed successfully.,warning
+Process started.,error
+Session expired.,success
+Resource unavailable.,debug
+Configuration updated.,warning
+Session expired.,info
+Configuration updated.,warning
+Update available.,success
+Process finished.,debug
+Operation completed successfully.,warning
+Update available.,warning
+User logged in.,info
+Process started.,info
+Update available.,info
+Permission denied.,success
+User logged in.,success
+Update available.,success
+Data saved.,success
+Permission denied.,warning
+File not found.,error
+Session expired.,success
+Connection timed out.,info
+Process started.,warning
+Update available.,success
+Process started.,error
+Low disk space.,warning
+Password changed.,success
+Update available.,error
+Session expired.,debug
+Process finished.,success
+Process started.,success
+Permission denied.,warning
+Data saved.,warning
+User logged in.,success
+Invalid input.,warning
+Session expired.,error
+File not found.,info
+Session expired.,debug
+Low disk space.,error
+Password changed.,warning
+Configuration updated.,debug
+Password changed.,info
+Session expired.,warning
+Permission denied.,debug
+Configuration updated.,error
+Operation completed successfully.,error
+Password changed.,error
+Process finished.,error
+Connection timed out.,error
+Password changed.,warning
+Configuration updated.,info
+Low disk space.,success
+Process started.,success
+Configuration updated.,warning
+Low disk space.,debug
+Low disk space.,error
+File not found.,warning
+File not found.,debug
+Permission denied.,info
+Password changed.,success
+Permission denied.,error
+Operation completed successfully.,info
+Invalid input.,debug
+Low disk space.,success
+Configuration updated.,success
+Operation completed successfully.,warning
+File not found.,debug
+Permission denied.,warning
+Process finished.,warning
+File not found.,debug
+Password changed.,error
+Process started.,success
+User logged in.,success
+Data saved.,success
+Permission denied.,error
+Update available.,error
+Update available.,info
+Process started.,warning
+Operation completed successfully.,debug
+Update available.,info
+Permission denied.,debug
+Invalid input.,success
+Permission denied.,success
+Connection timed out.,success
+Password changed.,success
+User logged in.,warning
+File not found.,success
+Permission denied.,warning
+File not found.,success
+Invalid input.,debug
+Invalid input.,error
+Data saved.,success
+Process started.,success
+Update available.,warning
+Operation completed successfully.,info
+Session expired.,debug
+Resource unavailable.,warning
+Connection timed out.,success
+User logged in.,warning
+Low disk space.,warning
+Update available.,debug
+Update available.,error
+Configuration updated.,error
+Connection timed out.,error
+Low disk space.,error
+Process started.,error
+Process finished.,warning
+Password changed.,debug
+User logged in.,info
+Data saved.,success
+Data saved.,error
+Data saved.,debug
+Connection timed out.,info
+Data saved.,error
+Session expired.,warning
+Invalid input.,success
+Invalid input.,success
+Connection timed out.,warning
+User logged in.,success
+Invalid input.,success
+Process finished.,info
+Password changed.,info
+Password changed.,info
+Process finished.,info
+Configuration updated.,warning
+User logged in.,success
+File not found.,debug
+Configuration updated.,info
+User logged in.,warning
+Process started.,success
+Connection timed out.,warning
+Session expired.,debug
+Password changed.,debug
+Configuration updated.,error
+Password changed.,debug
+Permission denied.,error
+Resource unavailable.,info
+User logged in.,warning
+Process started.,error
+Connection timed out.,error
+Data saved.,success
+Connection timed out.,error
+Operation completed successfully.,info
+Resource unavailable.,info
+Permission denied.,error
+File not found.,warning
+Process started.,success
+User logged in.,success
+Session expired.,warning
+Resource unavailable.,info
+File not found.,debug
+Process started.,error
+Configuration updated.,error
+Connection timed out.,debug
+Connection timed out.,warning
+Process started.,success
+Connection timed out.,error
+Connection timed out.,debug
+Operation completed successfully.,info
+Configuration updated.,warning
+User logged in.,info
+Process finished.,success
+Process finished.,error
+Session expired.,success
+Low disk space.,info
+Data saved.,success
+Resource unavailable.,error
+Configuration updated.,warning
+Password changed.,warning
+Resource unavailable.,info
+User logged in.,error
+Resource unavailable.,error
+Process finished.,success
+Connection timed out.,success
+File not found.,warning
+User logged in.,info
+Configuration updated.,success
+Resource unavailable.,success
+User logged in.,warning
+Process started.,warning
+Password changed.,warning
+Low disk space.,warning
+Data saved.,success
+Update available.,debug
+Process started.,success
+Invalid input.,error
+Configuration updated.,warning
+Session expired.,warning
+Low disk space.,success
+Resource unavailable.,error
+Resource unavailable.,warning
+Low disk space.,debug
+Configuration updated.,warning
+Process finished.,info
+Session expired.,info
+Permission denied.,success
+Configuration updated.,warning
+Invalid input.,warning
+Update available.,warning
+Resource unavailable.,info
+Resource unavailable.,error
+Resource unavailable.,info
+Session expired.,warning
+Operation completed successfully.,debug
+Update available.,warning
+Process finished.,debug
+Operation completed successfully.,success
+Operation completed successfully.,info
+Update available.,debug
+Low disk space.,success
+User logged in.,warning
+Session expired.,error
+Operation completed successfully.,success
+Connection timed out.,info
+Configuration updated.,debug
+Password changed.,warning
+Process finished.,info
+File not found.,success
+Data saved.,error
+User logged in.,error
+Operation completed successfully.,debug
+Session expired.,success
+Permission denied.,error
+Data saved.,success
+Process finished.,error
+Resource unavailable.,error
+Process finished.,debug
+Session expired.,success
+File not found.,debug
+Connection timed out.,error
+User logged in.,error
+Data saved.,success
+Low disk space.,success
+File not found.,warning
+Configuration updated.,warning
+Password changed.,success
+Process finished.,error
+Permission denied.,info
+Invalid input.,success
+Connection timed out.,error
+File not found.,info
+Configuration updated.,success
+Low disk space.,error
+Data saved.,warning
+Process started.,warning
+Connection timed out.,debug
+Configuration updated.,info
+Invalid input.,warning
+Session expired.,info
+Invalid input.,info
+Password changed.,warning
+Data saved.,warning
+File not found.,error
+Configuration updated.,debug
+User logged in.,debug
+Data saved.,info
+Configuration updated.,success
+Session expired.,success
+Low disk space.,info
+Connection timed out.,success
+Operation completed successfully.,error
+File not found.,debug
+Permission denied.,debug
+Process finished.,error
+Low disk space.,info
+Process finished.,warning
+Operation completed successfully.,warning
+Update available.,success
+Data saved.,error
+Invalid input.,success
+Data saved.,info
+Process finished.,debug
+Low disk space.,error
+Process finished.,success
+File not found.,debug
+Process finished.,error
+Permission denied.,success
+Session expired.,success
+Configuration updated.,success
+Resource unavailable.,info
+File not found.,success
+Invalid input.,error
+Process finished.,warning
+Password changed.,success
+Permission denied.,warning
+Resource unavailable.,error
+Invalid input.,warning
+User logged in.,info
+Operation completed successfully.,debug
+Resource unavailable.,success
+Session expired.,info
+Permission denied.,error
+Password changed.,debug
+Process finished.,info
+File not found.,warning
+Update available.,success
+User logged in.,error
+File not found.,info
+Connection timed out.,success
+Session expired.,warning
+File not found.,debug
+Low disk space.,success
+File not found.,error
+Invalid input.,info
+Resource unavailable.,success
+Update available.,warning
+Operation completed successfully.,info
+Low disk space.,success
+User logged in.,info
+Low disk space.,success
+File not found.,success
+Connection timed out.,error
+Configuration updated.,success
+User logged in.,info
+Operation completed successfully.,error
+File not found.,warning
+Permission denied.,debug
+Connection timed out.,success
+Configuration updated.,error
+Process started.,error
+Low disk space.,debug
+Operation completed successfully.,error
+Low disk space.,debug
+File not found.,debug
+File not found.,success
+Connection timed out.,info
+Password changed.,warning
+Configuration updated.,error
+Session expired.,info
+Session expired.,success
+Process started.,warning
+Configuration updated.,warning
+Resource unavailable.,success
+Session expired.,info
+Password changed.,debug
+Resource unavailable.,error
+File not found.,error
+Connection timed out.,debug
+Configuration updated.,success
+Operation completed successfully.,debug
+Permission denied.,debug
+Process started.,info
+File not found.,error
+Low disk space.,info
+Operation completed successfully.,success
+Connection timed out.,warning
+Process finished.,error
+Low disk space.,info
+Resource unavailable.,debug
+User logged in.,error
+Connection timed out.,info
+Resource unavailable.,debug
+Process started.,debug
+Permission denied.,warning
+Update available.,info
+Low disk space.,warning
+Permission denied.,success
+Invalid input.,info
+Data saved.,error
+Resource unavailable.,error
+Resource unavailable.,info
+Session expired.,warning
+Session expired.,info
+Invalid input.,info
+Configuration updated.,success
+Invalid input.,error
+Process finished.,debug
+Permission denied.,info
+Configuration updated.,success
+Connection timed out.,warning
+Configuration updated.,error
+Invalid input.,warning
+Connection timed out.,warning
+Process finished.,info
+Password changed.,warning
+Connection timed out.,success
+Resource unavailable.,success
+Process started.,info
+Low disk space.,warning
+Process finished.,debug
+Invalid input.,info
+Configuration updated.,debug
+Connection timed out.,debug
+Session expired.,success
+Process finished.,info
+File not found.,success
+Permission denied.,debug
+Password changed.,success
+Resource unavailable.,success
+Update available.,info
+Low disk space.,warning
+File not found.,warning
+Session expired.,success
+Data saved.,debug
+File not found.,debug
+Session expired.,warning
+Operation completed successfully.,warning
+File not found.,success
+File not found.,warning
+Session expired.,debug
+Data saved.,warning
+Update available.,info
+Operation completed successfully.,error
+User logged in.,warning
+Invalid input.,error
+File not found.,warning
+Update available.,success
+Session expired.,success
+Data saved.,debug
+Resource unavailable.,info
+User logged in.,error
+User logged in.,success
+Low disk space.,warning
+Operation completed successfully.,success
+Process finished.,error
+Invalid input.,debug
+User logged in.,success
+Low disk space.,success
+Process finished.,info
+Update available.,error
+Password changed.,success
+Data saved.,error
+Invalid input.,debug
+Invalid input.,info
+Password changed.,error
+Update available.,debug
+Low disk space.,success
+Process started.,debug
+Process started.,debug
+Operation completed successfully.,error
+Invalid input.,debug
+Process started.,debug
+Update available.,success
+Data saved.,info
+Configuration updated.,success
+Invalid input.,error
+Connection timed out.,debug
+User logged in.,debug
+Update available.,error
+Update available.,success
+Process finished.,error
+Invalid input.,debug
+Password changed.,info
+Low disk space.,success
+Update available.,warning
+File not found.,info
+Update available.,success
+Connection timed out.,error
+Data saved.,debug
+Process started.,info
+Permission denied.,error
+User logged in.,error
+Process finished.,error
+Process started.,success
+Operation completed successfully.,debug
+Update available.,error
+Low disk space.,error
+Operation completed successfully.,info
+Connection timed out.,success
+Session expired.,success
+Password changed.,success
+Invalid input.,warning
+Invalid input.,error
+User logged in.,info
+Password changed.,info
+Process finished.,error
+Connection timed out.,info
+Low disk space.,error
+Invalid input.,info
+Configuration updated.,warning
+Process finished.,success
+Session expired.,debug
+Update available.,success
+Session expired.,warning
+File not found.,info
+Resource unavailable.,success
+Session expired.,info
+Operation completed successfully.,error
+Operation completed successfully.,success
+Password changed.,error
+Process finished.,debug
+Operation completed successfully.,success
+Resource unavailable.,error
+File not found.,success
+Update available.,info
+Password changed.,debug
+File not found.,warning
+Session expired.,debug
+Session expired.,warning
+Configuration updated.,success
+File not found.,warning
+Invalid input.,error
+Session expired.,success
+File not found.,info
+Low disk space.,info
+Process started.,warning
+Resource unavailable.,info
+Resource unavailable.,success
+Session expired.,error
+Configuration updated.,debug
+Session expired.,warning
+Resource unavailable.,warning
+Data saved.,info
+Low disk space.,info
+Update available.,info
+Invalid input.,info
+File not found.,warning
+Resource unavailable.,success
+Configuration updated.,success
+Update available.,error
+Connection timed out.,success
+Invalid input.,debug
+Session expired.,success
+File not found.,error
+Invalid input.,debug
+Invalid input.,info
+Low disk space.,success
+Process finished.,warning
+Password changed.,info
+Session expired.,success
+User logged in.,info
+User logged in.,success
+File not found.,success
+Update available.,warning
+File not found.,error
+Invalid input.,debug
+Update available.,warning
+Process finished.,debug
+Password changed.,warning
+Connection timed out.,error
+Low disk space.,warning
+Permission denied.,info
+Session expired.,error
+Resource unavailable.,error
+Connection timed out.,debug
+Permission denied.,warning
+Password changed.,success
+Resource unavailable.,success
+File not found.,info
+Session expired.,error
+Low disk space.,debug
+Permission denied.,warning
+Update available.,success
+Invalid input.,info
+Session expired.,success
+Invalid input.,success
+Permission denied.,warning
+Update available.,warning
+Process finished.,info
+Session expired.,info
+Connection timed out.,info
+Session expired.,info
+Data saved.,warning
+Password changed.,error
+Configuration updated.,debug
+Resource unavailable.,info
+Session expired.,warning
+Data saved.,debug
+File not found.,warning
+Resource unavailable.,info
+User logged in.,debug
+Update available.,warning
+Resource unavailable.,error
+Session expired.,info
+User logged in.,success
+Configuration updated.,error
+Password changed.,info
+Password changed.,debug
+Invalid input.,warning
+Connection timed out.,success
+Low disk space.,warning
+Process finished.,success
+Low disk space.,success
+Connection timed out.,error
+Data saved.,debug
+File not found.,warning
+Password changed.,info
+Connection timed out.,error
+Resource unavailable.,debug
+Connection timed out.,success
+Password changed.,success
+Configuration updated.,warning
+Process finished.,error
+Low disk space.,info
+Update available.,debug
+File not found.,error
+Configuration updated.,debug
+Configuration updated.,info
+Low disk space.,warning
+Invalid input.,success
+Process finished.,success
+Low disk space.,debug
+Invalid input.,info
+Permission denied.,debug
+File not found.,warning
+File not found.,warning
+Process finished.,warning
+Invalid input.,info
+Resource unavailable.,info
+Process finished.,warning
+Configuration updated.,info
+Data saved.,error
+Session expired.,debug
+Session expired.,info
+Permission denied.,success
+Operation completed successfully.,success
+Permission denied.,success
+Password changed.,error
+Operation completed successfully.,success
+Configuration updated.,debug
+Invalid input.,warning
+Permission denied.,warning
+Resource unavailable.,warning
+File not found.,error
+Operation completed successfully.,error
+Connection timed out.,success
+Data saved.,error
+Low disk space.,warning
+Session expired.,error
+Session expired.,info
+File not found.,warning
+Invalid input.,info
+Resource unavailable.,warning
+User logged in.,error
+Permission denied.,success
+Configuration updated.,warning
+Configuration updated.,success
+Invalid input.,debug
+Low disk space.,debug
+Permission denied.,error
+Process started.,warning
+Process started.,warning
+Low disk space.,warning
+Update available.,debug
+Invalid input.,warning
+Resource unavailable.,success
+Low disk space.,debug
+Resource unavailable.,error
+File not found.,success
+Data saved.,success
+Session expired.,success
+Invalid input.,info
+Operation completed successfully.,success
+Process started.,info
+Session expired.,error
+User logged in.,info
+Resource unavailable.,warning
+User logged in.,info
+User logged in.,success
+Process started.,warning
+Configuration updated.,warning
+Session expired.,debug
+Data saved.,info
+Low disk space.,info
+Permission denied.,info
+Process finished.,success
+Permission denied.,warning
+Invalid input.,info
+Session expired.,warning
+Password changed.,debug
+Process started.,warning
+Update available.,error
+Session expired.,success
+Low disk space.,warning
+Connection timed out.,success
+Operation completed successfully.,info
+Low disk space.,info
+User logged in.,error
+File not found.,warning
+Password changed.,error
+Permission denied.,success
+Resource unavailable.,error
+File not found.,warning
+Resource unavailable.,info
+Process started.,error
+File not found.,info
+Process started.,debug
+Low disk space.,warning
+User logged in.,warning
+Operation completed successfully.,success
+File not found.,debug
+Password changed.,info
+Password changed.,debug
+Password changed.,success
+User logged in.,info
+Low disk space.,success
+Process started.,error
+User logged in.,success
+User logged in.,warning
+User logged in.,info
+Connection timed out.,success
+Process finished.,debug
+Connection timed out.,error
+User logged in.,success
+Connection timed out.,success
+Invalid input.,success
+Low disk space.,info
+Process finished.,info
+Process finished.,error
+Update available.,success
+Password changed.,success
+Process finished.,error

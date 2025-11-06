@@ -1,0 +1,29 @@
+import csv
+import random
+
+categories = ['info', 'warning', 'error', 'debug', 'success']
+messages = [
+    'Operation completed successfully.',
+    'File not found.',
+    'User logged in.',
+    'Connection timed out.',
+    'Data saved.',
+    'Invalid input.',
+    'Permission denied.',
+    'Resource unavailable.',
+    'Process started.',
+    'Process finished.',
+    'Low disk space.',
+    'Update available.',
+    'Password changed.',
+    'Session expired.',
+    'Configuration updated.'
+]
+
+with open('messages.csv', 'w', newline='') as csvfile:
+    writer = csv.writer(csvfile)
+    writer.writerow(['message', 'category'])
+    for _ in range(1000):
+        msg = random.choice(messages)
+        cat = random.choice(categories)
+        writer.writerow([msg, cat])

@@ -1,0 +1,56 @@
+oop
+   encapsulation
+        properties+functions
+        (instance members)
+        sno,name,city (instance variables)
+
+        m1,m2 (member methods)
+
+        shape(static pi, static store)
+
+        for all object only one copy -- stack space
+
+        scala - no static keywor
+
+        static methods
+
+        class Person {}
+
+        object Person {}
+
+
+
+        X-CX,Y-CX,Z-CX,P-CX,Q-CX,R-CX - all class hava method calls p1()
+
+
+        A(abstract n1)-(B(n1),C(n1))
+
+        A obj=new B();
+        obj.n1();(right)
+
+        obj=new C();
+
+        obj.n1();(right)
+
+        X-P1()
+        Y-P1()
+        Z-P1()
+        P-P1()
+        Q-P1()
+        R-P1()
+
+        interface - CX
+        CX-X-P1()
+        CX-Y-P1()
+        CX-Z-P1()
+        CX-P-P1()
+        CX-Q-P1()
+        CX-R-P1()
+
+        static - companion objects
+        interface - traits
+
+       java oop - does not support multiple inheritance,scala aslo no
+       java oop - does not support operator overloading , 
+               scala - support operator overloading
+               
